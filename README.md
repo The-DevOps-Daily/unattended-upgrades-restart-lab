@@ -8,9 +8,12 @@ scripts/05-prove-closed.sh                                      # ufw, then prov
 ssh_to /root/lab/10-timers.sh 500                               # stock apt timers + 500 sampled fire times
 ssh_to /root/lab/20-setup.sh                                    # all updates, timers off, OLD redis-server, Node + ioredis
 ssh_to /root/lab/35-matrix.sh 5                                 # 4 persistence modes x 2 sizes x 5 runs (~45 min)
+ssh_to /root/lab/36-extra.sh                                    # AOF-only runs + a second ioredis client (~12 min)
+ssh_to /root/lab/38-loading-eta.py                              # loading_eta_seconds during a restart
 scripts/40-needrestart.sh default list override envl policy policy-override blacklist
 ssh_to /root/lab/60-timer-override.sh 300
 ssh_to /root/lab/65-reboot-time.sh
+ssh_to 'ldd /usr/bin/redis-server | grep ssl; grep -l "deb-systemd-invoke \$_dh_action" /var/lib/dpkg/info/*.postinst'
 scp -r root@$(host):/root/lab/results/* results/                # then scripts/50-summarize.py
 scripts/90-destroy.sh
 ```
@@ -46,11 +49,14 @@ The claim and what would prove it wrong are in [CLAIM.md](CLAIM.md).
 | `scripts/50-summarize.py` | anywhere | Per-run rows and per-group medians. `results/summary.{md,json}` |
 | `scripts/52-timeline.py` | anywhere | One run as a timeline: Redis log next to the raw client's state changes. |
 | `scripts/55-charts.py` | anywhere | Chart data for the post. `results/charts.json` |
+| one `ssh_to` command (top of this README) | lab | `results/70-postinst-restart-on-upgrade.txt`: `ldd /usr/bin/redis-server \| grep ssl`, then the 34 installed packages whose `postinst` contains `deb-systemd-invoke $_dh_action`. |
 | `scripts/90-destroy.sh` | workstation | Deletes the droplet and the firewall and shows that neither is left. `results/90-destroy.txt` |
 
 ## Results
 
-Droplet: DigitalOcean `s-1vcpu-512mb-10gb` in ams3, Ubuntu 24.04, kernel 6.8.0-155-generic, no swap, `unattended-upgrades 2.9.1+nmu4ubuntu1`, `needrestart 3.6-7ubuntu4.6`. Redis 7.0.15 from Ubuntu: `5:7.0.15-1build2` upgraded to `5:7.0.15-1ubuntu0.24.04.6` from `noble-security`. 400,000 keys = 72 MB in memory, a 45.6 MB RDB file.
+Post: [Ubuntu's Auto-Updates Restarted Redis at 9 AM: How to Control When Security Updates Restart Your Services](https://devops-daily.com/posts/unattended-upgrades-restarted-redis-control-service-restarts).
+
+Droplet: DigitalOcean `s-1vcpu-512mb-10gb` in ams3, Ubuntu 24.04, kernel 6.8.0-155-generic, no swap, `unattended-upgrades 2.9.1+nmu4ubuntu1`, `needrestart 3.6-7ubuntu4.6`. Redis 7.0.15 from Ubuntu: `5:7.0.15-1build2` upgraded to `5:7.0.15-1ubuntu0.24.04.6` from `noble-security`. 400,000 keys (plus one probe key) = 72 MiB in memory (`used_memory_human:72.06M`), a 45.6 MB RDB file.
 
 **Timers.** `apt-daily-upgrade.timer`: `OnCalendar=*-*-* 6:00`, `RandomizedDelaySec=60m`, `Persistent=true`, time zone `Etc/UTC`. 500 samples fired between 06:00:03 and 06:59:57 UTC (84, 88, 84, 93, 74, 77 per 10 minutes). With the override (`OnCalendar=` reset, `00:30`, `RandomizedDelaySec=15m`): 300 of 300 between 00:30 and 00:44. Without the reset, systemd keeps both `00:30` and `06:00`.
 
