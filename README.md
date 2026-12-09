@@ -58,7 +58,7 @@ Post: [Ubuntu's Auto-Updates Restarted Redis at 9 AM: How to Control When Securi
 
 Droplet: DigitalOcean `s-1vcpu-512mb-10gb` in ams3, Ubuntu 24.04, kernel 6.8.0-155-generic, no swap, `unattended-upgrades 2.9.1+nmu4ubuntu1`, `needrestart 3.6-7ubuntu4.6`. Redis 7.0.15 from Ubuntu: `5:7.0.15-1build2` upgraded to `5:7.0.15-1ubuntu0.24.04.6` from `noble-security`. 400,000 keys (plus one probe key) = 72 MiB in memory (`used_memory_human:72.06M`), a 45.6 MB RDB file.
 
-**Timers.** `apt-daily-upgrade.timer`: `OnCalendar=*-*-* 6:00`, `RandomizedDelaySec=60m`, `Persistent=true`, time zone `Etc/UTC`. 500 samples fired between 06:00:03 and 06:59:57 UTC (84, 88, 84, 93, 74, 77 per 10 minutes). With the override (`OnCalendar=` reset, `00:30`, `RandomizedDelaySec=15m`): 300 of 300 between 00:30 and 00:44. Without the reset, systemd keeps both `00:30` and `06:00`.
+**Timers.** `apt-daily-upgrade.timer`: `OnCalendar=*-*-* 6:00`, `RandomizedDelaySec=60m`, `Persistent=true`, time zone `Etc/UTC`. 500 sampled schedule times (NextElapseUSecRealtime) between 06:00:03 and 06:59:57 UTC (84, 88, 84, 93, 74, 77 per 10 minutes). With the override (`OnCalendar=` reset, `00:30`, `RandomizedDelaySec=15m`): 300 of 300 scheduled between 00:30:13 and 00:44:58. Without the reset, systemd keeps both `00:30` and `06:00`.
 
 **Client gap.** [results/summary.md](results/summary.md). Redis got a new PID in 50 of 50 runs, `SIGTERM` 10 to 19 s after the job started. Medians of 5 runs, raw client:
 
