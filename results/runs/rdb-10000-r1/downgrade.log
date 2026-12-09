@@ -1,0 +1,30 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Suggested packages:
+  ruby-redis
+The following packages will be DOWNGRADED:
+  redis-server redis-tools
+0 upgraded, 0 newly installed, 2 downgraded, 0 to remove and 0 not upgraded.
+Need to get 0 B/1217 kB of archives.
+After this operation, 10.2 kB disk space will be freed.
+dpkg: warning: downgrading redis-server from 5:7.0.15-1ubuntu0.24.04.6 to 5:7.0.15-1build2
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 106941 files and directories currently installed.)
+Preparing to unpack .../redis-server_5%3a7.0.15-1build2_amd64.deb ...
+Unpacking redis-server (5:7.0.15-1build2) over (5:7.0.15-1ubuntu0.24.04.6) ...
+dpkg: warning: downgrading redis-tools from 5:7.0.15-1ubuntu0.24.04.6 to 5:7.0.15-1build2
+Preparing to unpack .../redis-tools_5%3a7.0.15-1build2_amd64.deb ...
+Unpacking redis-tools (5:7.0.15-1build2) over (5:7.0.15-1ubuntu0.24.04.6) ...
+Setting up redis-tools (5:7.0.15-1build2) ...
+Setting up redis-server (5:7.0.15-1build2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.

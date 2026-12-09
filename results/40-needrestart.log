@@ -1,0 +1,59 @@
+libssl3t64 3.0.13-0ubuntu3
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+== default: services with a new PID
+redis-server.service 776 -> 1810
+ssh.service 959 -> 1800
+systemd-journald.service 279 -> 1785
+systemd-networkd.service 647 -> 1815
+systemd-resolved.service 474 -> 1794
+systemd-timesyncd.service 480 -> 1789
+systemd-udevd.service 696 -> 1798
+udisks2.service 795 -> 1796
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+libssl3t64 3.0.13-0ubuntu3
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+== override: services with a new PID
+ssh.service 959 -> 1608
+systemd-journald.service 278 -> 1596
+systemd-networkd.service 648 -> 1595
+systemd-resolved.service 478 -> 1600
+systemd-timesyncd.service 481 -> 1604
+systemd-udevd.service 697 -> 1607
+udisks2.service 794 -> 1610
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+libssl3t64 3.0.13-0ubuntu3
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+== envl: services with a new PID
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+libssl3t64 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1build2
+== policy: services with a new PID
+redis-server.service 2177 -> 2929
+ssh.service 959 -> 2916
+systemd-journald.service 278 -> 2904
+systemd-networkd.service 647 -> 2934
+systemd-resolved.service 467 -> 2913
+systemd-timesyncd.service 473 -> 2909
+systemd-udevd.service 696 -> 2915
+udisks2.service 796 -> 2919
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+libssl3t64 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1build2
+== policy-override: services with a new PID
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1ubuntu0.24.04.6
+libssl3t64 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1build2
+== blacklist: services with a new PID
+libssl3t64 3.0.13-0ubuntu3.18
+openssl 3.0.13-0ubuntu3.18
+redis-server 5:7.0.15-1build2

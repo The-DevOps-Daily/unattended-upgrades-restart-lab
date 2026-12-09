@@ -1,0 +1,11 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+redis-server is already the newest version (5:7.0.15-1build2).
+redis-tools is already the newest version (5:7.0.15-1build2).
+The following packages were automatically installed and are no longer required:
+  linux-headers-6.8.0-147 linux-headers-6.8.0-147-generic
+  linux-image-6.8.0-147-generic linux-modules-6.8.0-147-generic
+  linux-tools-6.8.0-147 linux-tools-6.8.0-147-generic
+Use 'apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.

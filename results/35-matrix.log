@@ -1,0 +1,41 @@
+rdb 10000 r1 raw unavailable_s 0.203 {'closed': 0.062, 'ECONNREFUSED': 0.141} | ioredis failed 0 max_ms 229
+rdb 10000 r2 raw unavailable_s 0.266 {'closed': 0.109, 'ECONNREFUSED': 0.157} | ioredis failed 0 max_ms 422
+rdb 10000 r3 raw unavailable_s 0.21 {'closed': 0.076, 'ECONNREFUSED': 0.134} | ioredis failed 0 max_ms 231
+rdb 10000 r4 raw unavailable_s 0.272 {'closed': 0.094, 'ECONNREFUSED': 0.178} | ioredis failed 0 max_ms 411
+rdb 10000 r5 raw unavailable_s 0.217 {'closed': 0.066, 'ECONNREFUSED': 0.151} | ioredis failed 0 max_ms 248
+aof 10000 r1 raw unavailable_s 0.247 {'closed': 0.069, 'ECONNREFUSED': 0.152, 'LOADING': 0.027} | ioredis failed 0 max_ms 1257
+aof 10000 r2 raw unavailable_s 0.229 {'closed': 0.068, 'ECONNREFUSED': 0.129, 'LOADING': 0.033} | ioredis failed 0 max_ms 230
+aof 10000 r3 raw unavailable_s 0.214 {'closed': 0.06, 'ECONNREFUSED': 0.13, 'LOADING': 0.024} | ioredis failed 0 max_ms 221
+aof 10000 r4 raw unavailable_s 0.214 {'closed': 0.063, 'ECONNREFUSED': 0.125, 'LOADING': 0.026} | ioredis failed 0 max_ms 223
+aof 10000 r5 raw unavailable_s 0.218 {'closed': 0.063, 'ECONNREFUSED': 0.128, 'LOADING': 0.027} | ioredis failed 0 max_ms 227
+aof-full 10000 r1 raw unavailable_s 0.248 {'closed': 0.076, 'ECONNREFUSED': 0.131, 'LOADING': 0.041} | ioredis failed 0 max_ms 1242
+aof-full 10000 r2 raw unavailable_s 0.248 {'closed': 0.064, 'ECONNREFUSED': 0.141, 'LOADING': 0.044} | ioredis failed 0 max_ms 1244
+aof-full 10000 r3 raw unavailable_s 0.219 {'closed': 0.059, 'ECONNREFUSED': 0.12, 'LOADING': 0.04} | ioredis failed 0 max_ms 1226
+aof-full 10000 r4 raw unavailable_s 0.341 {'closed': 0.105, 'ECONNREFUSED': 0.19, 'LOADING': 0.047} | ioredis failed 0 max_ms 1334
+aof-full 10000 r5 raw unavailable_s 0.28 {'closed': 0.104, 'ECONNREFUSED': 0.128, 'LOADING': 0.048} | ioredis failed 0 max_ms 1283
+none 10000 r1 raw unavailable_s 0.162 {'closed': 0.016, 'ECONNREFUSED': 0.146} | ioredis failed 0 max_ms 186
+none 10000 r2 raw unavailable_s 0.184 {'closed': 0.038, 'ECONNREFUSED': 0.146} | ioredis failed 0 max_ms 215
+none 10000 r3 raw unavailable_s 0.197 {'closed': 0.024, 'ECONNREFUSED': 0.173} | ioredis failed 0 max_ms 229
+none 10000 r4 raw unavailable_s 0.161 {'closed': 0.018, 'ECONNREFUSED': 0.143} | ioredis failed 0 max_ms 189
+none 10000 r5 raw unavailable_s 0.174 {'closed': 0.019, 'ECONNREFUSED': 0.155} | ioredis failed 0 max_ms 195
+rdb 400000 r1 raw unavailable_s 3.084 {'closed': 1.857, 'ECONNREFUSED': 0.264, 'LOADING': 0.963} | ioredis failed 0 max_ms 3219
+rdb 400000 r2 raw unavailable_s 2.949 {'closed': 2.002, 'ECONNREFUSED': 0.264, 'LOADING': 0.683} | ioredis failed 0 max_ms 3489
+rdb 400000 r3 raw unavailable_s 3.152 {'timeout': 2.034, 'closed': 0.146, 'ECONNREFUSED': 0.241, 'LOADING': 0.732} | ioredis failed 0 max_ms 3526
+rdb 400000 r4 raw unavailable_s 2.633 {'closed': 1.677, 'ECONNREFUSED': 0.197, 'LOADING': 0.76} | ioredis failed 0 max_ms 2969
+rdb 400000 r5 raw unavailable_s 2.685 {'closed': 1.781, 'ECONNREFUSED': 0.174, 'LOADING': 0.73} | ioredis failed 0 max_ms 3017
+aof 400000 r1 raw unavailable_s 2.838 {'closed': 1.807, 'ECONNREFUSED': 0.194, 'LOADING': 0.837} | ioredis failed 0 max_ms 3093
+aof 400000 r2 raw unavailable_s 2.662 {'closed': 1.729, 'ECONNREFUSED': 0.141, 'LOADING': 0.792} | ioredis failed 0 max_ms 2957
+aof 400000 r3 raw unavailable_s 2.671 {'closed': 1.689, 'ECONNREFUSED': 0.15, 'LOADING': 0.832} | ioredis failed 0 max_ms 2931
+aof 400000 r4 raw unavailable_s 2.9 {'closed': 1.804, 'ECONNREFUSED': 0.162, 'LOADING': 0.934} | ioredis failed 0 max_ms 3070
+aof 400000 r5 raw unavailable_s 2.601 {'closed': 1.67, 'ECONNREFUSED': 0.141, 'LOADING': 0.79} | ioredis failed 0 max_ms 2927
+aof-full 400000 r1 raw unavailable_s 3.678 {'closed': 1.712, 'ECONNREFUSED': 0.204, 'LOADING': 1.761} | ioredis failed 0 max_ms 3693
+aof-full 400000 r2 raw unavailable_s 3.635 {'closed': 1.849, 'ECONNREFUSED': 0.134, 'LOADING': 1.652} | ioredis failed 0 max_ms 12312
+aof-full 400000 r3 raw unavailable_s 3.843 {'closed': 1.76, 'ECONNREFUSED': 0.173, 'LOADING': 1.91} | ioredis failed 0 max_ms 3870
+aof-full 400000 r4 raw unavailable_s 3.716 {'closed': 1.734, 'ECONNREFUSED': 0.195, 'LOADING': 1.787} | ioredis failed 0 max_ms 12261
+aof-full 400000 r5 raw unavailable_s 4.033 {'closed': 1.951, 'ECONNREFUSED': 0.143, 'LOADING': 1.939} | ioredis failed 0 max_ms 4072
+none 400000 r1 raw unavailable_s 0.178 {'closed': 0.04, 'ECONNREFUSED': 0.138} | ioredis failed 0 max_ms 269
+none 400000 r2 raw unavailable_s 0.251 {'closed': 0.045, 'ECONNREFUSED': 0.206} | ioredis failed 0 max_ms 290
+none 400000 r3 raw unavailable_s 0.184 {'closed': 0.033, 'ECONNREFUSED': 0.151} | ioredis failed 0 max_ms 275
+none 400000 r4 raw unavailable_s 0.302 {'closed': 0.072, 'ECONNREFUSED': 0.231} | ioredis failed 0 max_ms 381
+none 400000 r5 raw unavailable_s 0.183 {'closed': 0.026, 'ECONNREFUSED': 0.157} | ioredis failed 0 max_ms 194
+MATRIX DONE

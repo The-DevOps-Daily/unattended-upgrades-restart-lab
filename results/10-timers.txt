@@ -1,0 +1,86 @@
+## date and time zone
+Wed Dec  9 02:02:27 UTC 2026
+Timezone=Etc/UTC
+
+## systemctl list-timers 'apt-daily*' --all
+NEXT                            LEFT LAST PASSED UNIT                    ACTIVATES
+Wed 2026-12-09 06:37:35 UTC 4h 35min -         - apt-daily-upgrade.timer apt-daily-upgrade.service
+Wed 2026-12-09 08:55:26 UTC       6h -         - apt-daily.timer         apt-daily.service
+
+2 timers listed.
+
+## systemctl cat apt-daily.timer
+[Unit]
+Description=Daily apt download activities
+[Timer]
+OnCalendar=*-*-* 6,18:00
+RandomizedDelaySec=12h
+Persistent=true
+[Install]
+WantedBy=timers.target
+## systemctl show apt-daily.timer (timer properties)
+TimersCalendar={ OnCalendar=*-*-* 06,18:00:00 ; next_elapse=Wed 2026-12-09 06:00:00 UTC }
+AccuracyUSec=1min
+RandomizedDelayUSec=12h
+FixedRandomDelay=no
+Persistent=yes
+
+## systemctl cat apt-daily-upgrade.timer
+[Unit]
+Description=Daily apt upgrade and clean activities
+After=apt-daily.timer
+[Timer]
+OnCalendar=*-*-* 6:00
+RandomizedDelaySec=60m
+Persistent=true
+[Install]
+WantedBy=timers.target
+## systemctl show apt-daily-upgrade.timer (timer properties)
+TimersCalendar={ OnCalendar=*-*-* 06:00:00 ; next_elapse=Wed 2026-12-09 06:00:00 UTC }
+AccuracyUSec=1min
+RandomizedDelayUSec=1h
+FixedRandomDelay=no
+Persistent=yes
+
+## systemctl cat apt-daily-upgrade.service
+[Unit]
+Description=Daily apt upgrade and clean activities
+Documentation=man:apt(8)
+ConditionACPower=true
+After=apt-daily.service network.target network-online.target systemd-networkd.service NetworkManager.service connman.service
+[Service]
+Type=oneshot
+ExecStartPre=-/usr/lib/apt/apt-helper wait-online
+ExecStart=/usr/lib/apt/apt.systemd.daily install
+KillMode=process
+TimeoutStopSec=900
+
+## 500 samples of sample-apt-daily.timer (same [Timer] settings), fire times as HH:MM UTC, sorted
+first: 06:01 3
+last:  17:58 1
+
+## 500 samples of sample-apt-daily-upgrade.timer (same [Timer] settings), fire times as HH:MM UTC, sorted
+first: 06:00 10
+last:  06:59 6
+
+## the real apt-daily-upgrade.timer, restarted 20 times
+Wed 2026-12-09 06:24:15 UTC
+Wed 2026-12-09 06:44:02 UTC
+Wed 2026-12-09 06:51:47 UTC
+Wed 2026-12-09 06:13:03 UTC
+Wed 2026-12-09 06:45:57 UTC
+Wed 2026-12-09 06:43:02 UTC
+Wed 2026-12-09 06:17:16 UTC
+Wed 2026-12-09 06:30:54 UTC
+Wed 2026-12-09 06:54:45 UTC
+Wed 2026-12-09 06:01:53 UTC
+Wed 2026-12-09 06:09:54 UTC
+Wed 2026-12-09 06:34:06 UTC
+Wed 2026-12-09 06:58:33 UTC
+Wed 2026-12-09 06:12:44 UTC
+Wed 2026-12-09 06:36:14 UTC
+Wed 2026-12-09 06:44:39 UTC
+Wed 2026-12-09 06:45:56 UTC
+Wed 2026-12-09 06:23:42 UTC
+Wed 2026-12-09 06:10:45 UTC
+Wed 2026-12-09 06:10:40 UTC

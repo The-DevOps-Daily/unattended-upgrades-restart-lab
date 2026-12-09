@@ -1,0 +1,26 @@
+51603:signal-handler (1796785184) Received SIGTERM scheduling shutdown...
+51603:M 09 Dec 2026 02:59:44.747 # User requested shutdown...
+51603:M 09 Dec 2026 02:59:44.748 * Calling fsync() on the AOF file.
+51603:M 09 Dec 2026 02:59:44.754 * Saving the final RDB snapshot before exiting.
+51603:M 09 Dec 2026 02:59:46.611 * DB saved on disk
+51603:M 09 Dec 2026 02:59:46.612 * Removing the pid file.
+51603:M 09 Dec 2026 02:59:46.613 # Redis is now ready to exit, bye bye...
+52137:C 09 Dec 2026 02:59:46.866 * Supervised by systemd. Please make sure you set appropriate values for TimeoutStartSec and TimeoutStopSec in your service unit.
+52137:C 09 Dec 2026 02:59:46.866 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+52137:C 09 Dec 2026 02:59:46.866 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=52137, just started
+52137:C 09 Dec 2026 02:59:46.866 # Configuration loaded
+52137:M 09 Dec 2026 02:59:46.868 * monotonic clock: POSIX clock_gettime
+52137:M 09 Dec 2026 02:59:46.873 * Running mode=standalone, port=6379.
+52137:M 09 Dec 2026 02:59:46.873 # Server initialized
+52137:M 09 Dec 2026 02:59:46.873 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+52137:M 09 Dec 2026 02:59:46.877 * Reading RDB base file on AOF loading...
+52137:M 09 Dec 2026 02:59:46.877 * Loading RDB produced by version 7.0.15
+52137:M 09 Dec 2026 02:59:46.877 * RDB age 112 seconds
+52137:M 09 Dec 2026 02:59:46.877 * RDB memory usage when created 72.06 Mb
+52137:M 09 Dec 2026 02:59:46.877 * RDB is base AOF
+52137:M 09 Dec 2026 02:59:47.762 * Done loading RDB, keys loaded: 400001, keys expired: 0.
+52137:M 09 Dec 2026 02:59:47.762 * DB loaded from base file appendonly.aof.2.base.rdb: 0.886 seconds
+52137:M 09 Dec 2026 02:59:49.139 * DB loaded from incr file appendonly.aof.2.incr.aof: 1.377 seconds
+52137:M 09 Dec 2026 02:59:49.139 * DB loaded from append only file: 2.263 seconds
+52137:M 09 Dec 2026 02:59:49.139 * Opening AOF incr file appendonly.aof.2.incr.aof on server start
+52137:M 09 Dec 2026 02:59:49.139 * Ready to accept connections

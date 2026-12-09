@@ -1,0 +1,10 @@
+before_version=5:7.0.15-1build2
+before_pid=7332
+before_dbsize=10001
+used_memory_human:2.72M
+file 4096 appendonlydir
+file 1140110 dump.rdb
+file 1140110 appendonly.aof.2.base.rdb
+file 0 appendonly.aof.2.incr.aof
+file 88 appendonly.aof.manifest
+mem_available_kb=306308

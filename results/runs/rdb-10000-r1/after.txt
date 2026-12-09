@@ -1,0 +1,6 @@
+service_start=1796782472.998616681
+service_end=1796782494.350785811
+after_version=5:7.0.15-1ubuntu0.24.04.6
+after_pid=3385
+after_dbsize=10001
+oom_kills=0

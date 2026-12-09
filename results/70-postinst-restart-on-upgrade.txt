@@ -1,0 +1,2 @@
+	libssl.so.3 => /lib/x86_64-linux-gnu/libssl.so.3 (0x00007f10a9556000)
+apport-core-dump-handler apport apt base-files bolt cron dmeventd e2fsprogs fwupd grub-common libpam-modules-bin logrotate lvm2 lxd-installer man-db mdadm modemmanager multipath-tools networkd-dispatcher open-vm-tools pollinate redis-server rsync rsyslog secureboot-db snapd systemd-resolved systemd-timesyncd tpm-udev udev udisks2 update-notifier-common util-linux uuid-runtime 

@@ -1,0 +1,1 @@
+lrwxrwxrwx 1 redis redis 0 Dec  9 03:18 /proc/3537/exe -> / (deleted)

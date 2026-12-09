@@ -1,0 +1,144 @@
+2026-12-09T03:05:17+00:00 uu-restart-lab systemd-timesyncd[478]: Contacted time server <ip>:123 (ntp.ubuntu.com).
+2026-12-09T03:05:17+00:00 uu-restart-lab systemd-timesyncd[478]: Initial clock synchronization to Wed 2026-12-09 03:05:17.033950 UTC.
+2026-12-09T03:05:17+00:00 uu-restart-lab systemd-resolved[468]: Clock change detected. Flushing caches.
+2026-12-09T03:05:21+00:00 uu-restart-lab systemd[1]: systemd-timedated.service: Deactivated successfully.
+2026-12-09T03:05:22+00:00 uu-restart-lab apt.systemd.daily[1230]: /usr/bin/unattended-upgrade:567: DeprecationWarning: This process (pid=1230) is multi-threaded, use of fork() may lead to deadlocks in the child.
+2026-12-09T03:05:22+00:00 uu-restart-lab apt.systemd.daily[1230]:   pid = os.fork()
+2026-12-09T03:05:27+00:00 uu-restart-lab dbus-daemon[767]: [system] Activating via systemd: service name='org.freedesktop.PackageKit' unit='packagekit.service' requested by ':1.20' (uid=0 pid=1361 comm="/usr/bin/gdbus call --system --dest org.freedeskto" label="unconfined")
+2026-12-09T03:05:27+00:00 uu-restart-lab systemd[1]: Starting packagekit.service - PackageKit Daemon...
+2026-12-09T03:05:27+00:00 uu-restart-lab PackageKit[1365]: daemon start
+2026-12-09T03:05:27+00:00 uu-restart-lab dbus-daemon[767]: [system] Successfully activated service 'org.freedesktop.PackageKit'
+2026-12-09T03:05:27+00:00 uu-restart-lab systemd[1]: Started packagekit.service - PackageKit Daemon.
+2026-12-09T03:05:28+00:00 uu-restart-lab systemd[1]: Reexecuting requested from client PID 1392 ('systemctl') (unit apt-daily-upgrade.service)...
+2026-12-09T03:05:28+00:00 uu-restart-lab systemd[1]: Reexecuting.
+2026-12-09T03:05:28+00:00 uu-restart-lab systemd[1]: systemd 255.4-1ubuntu8.19 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+2026-12-09T03:05:28+00:00 uu-restart-lab systemd[1]: Detected virtualization kvm.
+2026-12-09T03:05:28+00:00 uu-restart-lab systemd[1]: Detected architecture x86-64.
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[1110]: Received disconnect from <ip> port 51310:11: disconnected by user
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[1110]: Disconnected from user root <ip> port 51310
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[1110]: pam_unix(sshd:session): session closed for user root
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: session-5.scope: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-logind[789]: Session 5 logged out. Waiting for processes to exit.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-logind[789]: Removed session 5.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping redis-server.service - Advanced key-value store...
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[962]: Received signal 15; terminating.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-journald.service - Journal Service...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-journald[278]: Received SIGTERM from PID 1 (systemd).
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-journald[278]: Journal stopped
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup was skipped because of an unmet condition check (ConditionFileIsExecutable=/usr/bin/ovs-vsctl).
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: vpc-peering.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped vpc-peering.service - VPC Peering Route Injection.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping vpc-peering.service - VPC Peering Route Injection...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-networkd-wait-online.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-networkd-wait-online.service - Wait for Network to be Configured.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-networkd-wait-online.service - Wait for Network to be Configured...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-networkd.service - Network Configuration...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: ssh.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-resolved.service - Network Name Resolution...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-timesyncd.service - Network Time Synchronization...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-journald.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-journald.service - Journal Service.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting systemd-journald.service - Journal Service...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-timesyncd.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-timesyncd.service - Network Time Synchronization.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-networkd.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-networkd.service - Network Configuration.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping systemd-udevd.service - Rule-based Manager for Device Events and Files...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopping udisks2.service - Disk Manager...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-resolved.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-resolved.service - Network Name Resolution.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting systemd-resolved.service - Network Name Resolution...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: systemd-udevd.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped systemd-udevd.service - Rule-based Manager for Device Events and Files.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting systemd-udevd.service - Rule-based Manager for Device Events and Files...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: udisks2.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped udisks2.service - Disk Manager.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting udisks2.service - Disk Manager...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-journald[1447]: Collecting audit messages is disabled.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-journald[1447]: Journal started
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-journald[1447]: System Journal (/var/log/journal/d825cfe983f6457c9bb47eac5228b8ed) is 23.2M, max 885.3M, 862.0M free.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Started systemd-journald.service - Journal Service.
+2026-12-09T03:05:29+00:00 uu-restart-lab unknown[797]: udisks daemon version 2.10.1 exiting
+2026-12-09T03:05:29+00:00 uu-restart-lab udisksd[1460]: udisks daemon version 2.10.1 starting
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[1462]: Server listening on 0.0.0.0 port 22.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+2026-12-09T03:05:29+00:00 uu-restart-lab sshd[1462]: Server listening on :: port 22.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: redis-server.service: Deactivated successfully.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Stopped redis-server.service - Advanced key-value store.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Starting redis-server.service - Advanced key-value store...
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-udevd[1458]: Using default interface naming scheme 'v255'.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Started systemd-timesyncd.service - Network Time Synchronization.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd[1]: Started udisks2.service - Disk Manager.
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-resolved[1456]: Positive Trust Anchors:
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-resolved[1456]: . IN DS 20326 8 2 e06d44b80b8f1d39a95c0b0d7c65d08458e880409bbc683457104237c7f8ec8d
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-resolved[1456]: . IN DS 38696 8 2 683d2d0acb8c9b712a1948b27f741219298d0a450d612c483af444a4c0fb2b16
+2026-12-09T03:05:29+00:00 uu-restart-lab systemd-resolved[1456]: Negative trust anchors: home.arpa 10.in-addr.arpa 16.172.in-addr.arpa 17.172.in-addr.arpa 18.172.in-addr.arpa 19.172.in-addr.arpa 20.172.in-addr.arpa 21.172.in-addr.arpa 22.172.in-addr.arpa 23.172.in-addr.arpa 24.172.in-addr.arpa 25.172.in-addr.arpa 26.172.in-addr.arpa 27.172.in-addr.arpa 28.172.in-addr.arpa 29.172.in-addr.arpa 30.172.in-addr.arpa 31.172.in-addr.arpa <ip>.in-addr.arpa <ip>.in-addr.arpa 168.192.in-addr.arpa d.f.ip6.arpa ipv4only.arpa corp home internal intranet lan local private test
+2026-12-09T03:05:29+00:00 uu-restart-lab udisksd[1460]: Acquired the name org.freedesktop.UDisks2 on the system message bus
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Started systemd-udevd.service - Rule-based Manager for Device Events and Files.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Starting systemd-networkd.service - Network Configuration...
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-resolved[1456]: Using system hostname 'uu-restart-lab'.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Started systemd-resolved.service - Network Name Resolution.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Started redis-server.service - Advanced key-value store.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: lo: Link UP
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: lo: Gained carrier
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth0: Link UP
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth0: Gained carrier
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth1: Link UP
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth1: Gained carrier
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth0: Gained IPv6LL
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth1: Gained IPv6LL
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: Enumeration completed
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Started systemd-networkd.service - Network Configuration.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Starting systemd-networkd-wait-online.service - Wait for Network to be Configured...
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth0: found matching network '/run/systemd/network/10-netplan-eth0.network', based on potentially unpredictable interface name.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth0: Configuring with /run/systemd/network/10-netplan-eth0.network.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth1: found matching network '/run/systemd/network/10-netplan-eth1.network', based on potentially unpredictable interface name.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-networkd[1477]: eth1: Configuring with /run/systemd/network/10-netplan-eth1.network.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd-timesyncd[1452]: Network configuration changed, trying to establish connection.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Finished systemd-networkd-wait-online.service - Wait for Network to be Configured.
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Starting vpc-peering.service - VPC Peering Route Injection...
+2026-12-09T03:05:30+00:00 uu-restart-lab systemd[1]: Finished vpc-peering.service - VPC Peering Route Injection.
+2026-12-09T03:05:35+00:00 uu-restart-lab systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+2026-12-09T03:05:35+00:00 uu-restart-lab systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+2026-12-09T03:05:35+00:00 uu-restart-lab systemd[1]: apt-daily-upgrade.service: Consumed 14.927s CPU time, 234.9M memory peak, 0B memory swap peak.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: Stopping user@0.service - User Manager for UID 0...
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Activating special unit exit.target...
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped target default.target - Main User Target.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped target basic.target - Basic System.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped target paths.target - Paths.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped target sockets.target - Sockets.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped target timers.target - Timers.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopped launchpadlib-cache-clean.timer - Clean up old files in the Launchpadlib cache.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed dbus.socket - D-Bus User Message Bus Socket.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed dirmngr.socket - GnuPG network certificate management daemon.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed gpg-agent-browser.socket - GnuPG cryptographic agent and passphrase cache (access for web browsers).
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed gpg-agent-extra.socket - GnuPG cryptographic agent and passphrase cache (restricted).
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Stopping gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation)...
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed gpg-agent.socket - GnuPG cryptographic agent and passphrase cache.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed keyboxd.socket - GnuPG public key management service.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed pk-debconf-helper.socket - debconf communication socket.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed snapd.session-agent.socket - REST API socket for snapd user session agent.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Closed gpg-agent-ssh.socket - GnuPG cryptographic agent (ssh-agent emulation).
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Removed slice app.slice - User Application Slice.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Reached target shutdown.target - Shutdown.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Finished systemd-exit.service - Exit the Session.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[968]: Reached target exit.target - Exit the Session.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: user@0.service: Deactivated successfully.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: Stopped user@0.service - User Manager for UID 0.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: Stopping user-runtime-dir@0.service - User Runtime Directory /run/user/0...
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: run-user-0.mount: Deactivated successfully.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: user-runtime-dir@0.service: Deactivated successfully.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: Stopped user-runtime-dir@0.service - User Runtime Directory /run/user/0.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: Removed slice user-0.slice - User Slice of UID 0.
+2026-12-09T03:05:39+00:00 uu-restart-lab systemd[1]: user-0.slice: Consumed 1.468s CPU time, 31.6M memory peak, 0B memory swap peak.

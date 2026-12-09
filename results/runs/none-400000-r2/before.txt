@@ -1,0 +1,5 @@
+before_version=5:7.0.15-1build2
+before_pid=40586
+before_dbsize=400001
+used_memory_human:72.11M
+mem_available_kb=235440

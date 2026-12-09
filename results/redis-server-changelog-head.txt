@@ -1,0 +1,60 @@
+Get:1 https://changelogs.ubuntu.com redis 5:7.0.15-1ubuntu0.24.04.6 Changelog [77.6 kB]
+redis (5:7.0.15-1ubuntu0.24.04.6) noble-security; urgency=medium
+
+  * SECURITY UPDATE: Denial of Service
+    - debian/patches/CVE-2025-21605.patch: Limiting output buffer for
+      unauthenticated client
+    - debian/patches/CVE-2025-46819.patch: LUA out-of-bound read
+    - debian/patches/CVE-2025-48367.patch: Retry accept() even if
+      accepted connection reports an error
+    - CVE-2025-21605
+    - CVE-2025-46819
+    - CVE-2025-48367
+  * SECURITY UPDATE: Arbitrary Code Execution
+    - debian/patches/CVE-2025-27151.patch: Check length of AOF file name
+      in redis-check-aof
+    - debian/patches/CVE-2025-46818.patch: Lua script can be executed in
+      the context of another user
+    - debian/patches/CVE-2026-23631.patch: Fix use-after-free when
+      fullsync happens while replica is running a timed out script
+    - debian/patches/CVE-2026-25243.patch: Invalid Memory Access in
+      Redis RESTORE Command
+    - debian/patches/CVE-2026-66373.patch: Reject corrupt stream RDB
+      with shared NACK across consumers
+    - CVE-2025-27151
+    - CVE-2025-46818
+    - CVE-2026-23631
+    - CVE-2026-25243
+    - CVE-2026-66373
+
+ -- Bruce Cable <bruce.cable@canonical.com>  Mon, 30 Nov 2026 16:02:11 +1100
+
+redis (5:7.0.15-1ubuntu0.24.04.5) noble-security; urgency=medium
+
+  * SECURITY UPDATE: Use-after-free vulnerability in tlsProcessPendingData()
+    - debian/patches/CVE-2026-81934.patch: Fix use-after-free in
+      tlsProcessPendingData() pending-list iteration (#1391) in src/tls.c.
+    - CVE-2026-81934
+  * SECURITY UPDATE: Potential out-of-bounds read and denial of service
+    vulnerability due to missing null-terminator check
+    - debian/patches/CVE-2026-92925.patch: Reject cluster bus PING extensions
+      with missing null terminator (#15263) in src/cluster.c.
+    - CVE-2026-92925
+
+ -- Hurman <hurman@canonical.com>  Thu, 01 Oct 2026 14:59:20 +0800
+
+redis (5:7.0.15-1ubuntu0.24.04.4) noble-security; urgency=medium
+
+  * SECURITY UPDATE: undefined behavior in bit.tohex
+    - debian/patches/CVE-2024-31449.patch: explicitly check INT_MIN
+      value in bit_tohex to prevent undefined behavior when negating
+    - CVE-2024-31449
+
+ -- Vyom Yadav <vyom.yadav@canonical.com>  Sun, 12 Apr 2026 14:17:25 +0530
+
+redis (5:7.0.15-1ubuntu0.24.04.3) noble-security; urgency=medium
+
+  * Non-maintainer upload.
+  * Fix CVE-2025-32023: heap out-of-bounds write in HyperLogLog (LP: #2141721)
+
+ -- Titi Wangsa Damhore <titi@wangsa.dev>  Thu, 12 Feb 2026 14:44:54 -0800

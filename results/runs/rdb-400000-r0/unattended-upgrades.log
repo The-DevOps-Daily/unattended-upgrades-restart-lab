@@ -1,0 +1,10 @@
+2026-12-09 02:12:26,948 INFO Starting unattended upgrades script
+2026-12-09 02:12:26,949 INFO Allowed origins are: o=Ubuntu,a=noble, o=Ubuntu,a=noble-security, o=UbuntuESMApps,a=noble-apps-security, o=UbuntuESM,a=noble-infra-security
+2026-12-09 02:12:26,949 INFO Initial blacklist: 
+2026-12-09 02:12:26,949 INFO Initial whitelist (not strict): 
+2026-12-09 02:12:42,748 INFO Removing unused kernel packages: linux-image-6.8.0-147-generic linux-modules-6.8.0-147-generic linux-tools-6.8.0-147 linux-tools-6.8.0-147-generic linux-headers-6.8.0-147-generic linux-headers-6.8.0-147
+2026-12-09 02:13:26,535 INFO Packages that were successfully auto-removed: linux-headers-6.8.0-147 linux-headers-6.8.0-147-generic linux-image-6.8.0-147-generic linux-modules-6.8.0-147-generic linux-tools-6.8.0-147 linux-tools-6.8.0-147-generic
+2026-12-09 02:13:26,536 INFO Packages that are kept back: 
+2026-12-09 02:13:27,502 INFO Packages that will be upgraded: redis-server redis-tools
+2026-12-09 02:13:27,503 INFO Writing dpkg log to /var/log/unattended-upgrades/unattended-upgrades-dpkg.log
+2026-12-09 02:13:46,098 INFO All upgrades installed

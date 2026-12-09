@@ -1,0 +1,52 @@
+{
+ "commands": 3192,
+ "failed": 0,
+ "failures": [],
+ "max_ms": 2969,
+ "p99_ms": 2578,
+ "slow_commands": 258,
+ "events": [
+  {
+   "t": 1796783701.483,
+   "ev": "connect"
+  },
+  {
+   "t": 1796783701.488,
+   "ev": "ready"
+  },
+  {
+   "t": 1796783720.071,
+   "ev": "error",
+   "msg": "read ECONNRESET"
+  },
+  {
+   "t": 1796783720.085,
+   "ev": "close"
+  },
+  {
+   "t": 1796783720.085,
+   "ev": "reconnecting"
+  },
+  {
+   "t": 1796783720.152,
+   "ev": "error",
+   "msg": "connect ECONNREFUSED 127.0.0.1:6379"
+  },
+  {
+   "t": 1796783720.154,
+   "ev": "close"
+  },
+  {
+   "t": 1796783720.154,
+   "ev": "reconnecting"
+  },
+  {
+   "t": 1796783720.259,
+   "ev": "connect"
+  },
+  {
+   "t": 1796783721.309,
+   "ev": "ready"
+  }
+ ]
+}

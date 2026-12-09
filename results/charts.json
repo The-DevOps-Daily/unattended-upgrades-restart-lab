@@ -1,0 +1,235 @@
+{
+ "phases_10000": {
+  "type": "bar",
+  "unit": "s",
+  "rows": [
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0.076,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0.151,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0,
+    "series": "LOADING"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.063,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.129,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.027,
+    "series": "LOADING"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 0.076,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 0.131,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 0.044,
+    "series": "LOADING"
+   },
+   {
+    "label": "No persistence",
+    "value": 0.019,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "No persistence",
+    "value": 0.146,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "No persistence",
+    "value": 0,
+    "series": "LOADING"
+   }
+  ]
+ },
+ "total_10000": {
+  "type": "bar",
+  "unit": "s",
+  "rows": [
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0.217,
+    "tick": 0.272
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.218,
+    "tick": 0.247
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 0.248,
+    "tick": 0.341
+   },
+   {
+    "label": "No persistence",
+    "value": 0.174,
+    "tick": 0.197
+   }
+  ]
+ },
+ "phases_400000": {
+  "type": "bar",
+  "unit": "s",
+  "rows": [
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 1.857,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0.241,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 0.732,
+    "series": "LOADING"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 1.729,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.15,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 0.832,
+    "series": "LOADING"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 1.76,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 0.173,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 1.787,
+    "series": "LOADING"
+   },
+   {
+    "label": "AOF only, no snapshots",
+    "value": 0.029,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "AOF only, no snapshots",
+    "value": 0.147,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "AOF only, no snapshots",
+    "value": 0.807,
+    "series": "LOADING"
+   },
+   {
+    "label": "No persistence",
+    "value": 0.04,
+    "series": "blocked (final save)"
+   },
+   {
+    "label": "No persistence",
+    "value": 0.157,
+    "series": "ECONNREFUSED"
+   },
+   {
+    "label": "No persistence",
+    "value": 0,
+    "series": "LOADING"
+   }
+  ]
+ },
+ "total_400000": {
+  "type": "bar",
+  "unit": "s",
+  "rows": [
+   {
+    "label": "Snapshots (Ubuntu default)",
+    "value": 2.949,
+    "tick": 3.152
+   },
+   {
+    "label": "AOF, just rewritten",
+    "value": 2.671,
+    "tick": 2.9
+   },
+   {
+    "label": "AOF, big incr file",
+    "value": 3.716,
+    "tick": 4.033
+   },
+   {
+    "label": "AOF only, no snapshots",
+    "value": 0.987,
+    "tick": 1.026
+   },
+   {
+    "label": "No persistence",
+    "value": 0.184,
+    "tick": 0.302
+   }
+  ]
+ },
+ "timer_upgrade": {
+  "type": "bar",
+  "rows": [
+   {
+    "label": "06:00-06:09",
+    "value": 84
+   },
+   {
+    "label": "06:10-06:19",
+    "value": 88
+   },
+   {
+    "label": "06:20-06:29",
+    "value": 84
+   },
+   {
+    "label": "06:30-06:39",
+    "value": 93
+   },
+   {
+    "label": "06:40-06:49",
+    "value": 74
+   },
+   {
+    "label": "06:50-06:59",
+    "value": 77
+   }
+  ]
+ }
+}

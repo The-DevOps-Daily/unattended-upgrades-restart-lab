@@ -1,0 +1,15 @@
+NEEDRESTART-VER: 3.6
+NEEDRESTART-KCUR: 6.8.0-155-generic
+NEEDRESTART-KEXP: 6.8.0-155-generic
+NEEDRESTART-KSTA: 1
+NEEDRESTART-SVC: redis-server.service
+NEEDRESTART-SVC: ssh.service
+NEEDRESTART-SVC: systemd-journald.service
+NEEDRESTART-SVC: systemd-logind.service
+NEEDRESTART-SVC: systemd-manager
+NEEDRESTART-SVC: systemd-networkd.service
+NEEDRESTART-SVC: systemd-resolved.service
+NEEDRESTART-SVC: systemd-timesyncd.service
+NEEDRESTART-SVC: systemd-udevd.service
+NEEDRESTART-SVC: udisks2.service
+NEEDRESTART-SESS: root @ user manager service

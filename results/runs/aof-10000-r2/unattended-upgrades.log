@@ -1,0 +1,7 @@
+2026-12-09 02:19:36,496 INFO Starting unattended upgrades script
+2026-12-09 02:19:36,497 INFO Allowed origins are: o=Ubuntu,a=noble, o=Ubuntu,a=noble-security, o=UbuntuESMApps,a=noble-apps-security, o=UbuntuESM,a=noble-infra-security
+2026-12-09 02:19:36,497 INFO Initial blacklist: 
+2026-12-09 02:19:36,497 INFO Initial whitelist (not strict): 
+2026-12-09 02:19:42,000 INFO Packages that will be upgraded: redis-server redis-tools
+2026-12-09 02:19:42,000 INFO Writing dpkg log to /var/log/unattended-upgrades/unattended-upgrades-dpkg.log
+2026-12-09 02:19:55,369 INFO All upgrades installed

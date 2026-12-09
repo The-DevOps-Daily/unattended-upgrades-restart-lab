@@ -1,0 +1,4 @@
+.host
+__pycache__/
+node_modules/
+.known_hosts

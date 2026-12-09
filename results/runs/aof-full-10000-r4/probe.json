@@ -1,0 +1,45 @@
+{
+ "start": 1796783111.9749165,
+ "end": 1796783144.2761228,
+ "counts": {
+  "ok": 5843,
+  "closed": 1,
+  "ECONNREFUSED": 32,
+  "LOADING": 3
+ },
+ "events": [
+  {
+   "t": 1796783111.9749,
+   "state": "ok",
+   "took_ms": 4.4
+  },
+  {
+   "t": 1796783129.3902,
+   "state": "closed",
+   "took_ms": 97.8
+  },
+  {
+   "t": 1796783129.4947,
+   "state": "ECONNREFUSED",
+   "took_ms": 0.3
+  },
+  {
+   "t": 1796783129.6846,
+   "state": "LOADING",
+   "took_ms": 25.7
+  },
+  {
+   "t": 1796783129.7313,
+   "state": "ok",
+   "took_ms": 0.5
+  }
+ ],
+ "first_bad": 1796783129.3902,
+ "first_ok_after": 1796783129.7313,
+ "unavailable_s": 0.341,
+ "spans_s": {
+  "closed": 0.105,
+  "ECONNREFUSED": 0.19,
+  "LOADING": 0.047
+ }
+}

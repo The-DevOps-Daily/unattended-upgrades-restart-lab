@@ -1,0 +1,20 @@
+22389:signal-handler (1796783540) Received SIGTERM scheduling shutdown...
+22389:M 09 Dec 2026 02:32:20.411 # User requested shutdown...
+22389:M 09 Dec 2026 02:32:20.417 * Saving the final RDB snapshot before exiting.
+22389:M 09 Dec 2026 02:32:22.239 * DB saved on disk
+22389:M 09 Dec 2026 02:32:22.241 * Removing the pid file.
+22389:M 09 Dec 2026 02:32:22.241 # Redis is now ready to exit, bye bye...
+23018:C 09 Dec 2026 02:32:22.524 * Supervised by systemd. Please make sure you set appropriate values for TimeoutStartSec and TimeoutStopSec in your service unit.
+23018:C 09 Dec 2026 02:32:22.524 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+23018:C 09 Dec 2026 02:32:22.524 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=23018, just started
+23018:C 09 Dec 2026 02:32:22.525 # Configuration loaded
+23018:M 09 Dec 2026 02:32:22.525 * monotonic clock: POSIX clock_gettime
+23018:M 09 Dec 2026 02:32:22.529 * Running mode=standalone, port=6379.
+23018:M 09 Dec 2026 02:32:22.530 # Server initialized
+23018:M 09 Dec 2026 02:32:22.530 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+23018:M 09 Dec 2026 02:32:22.531 * Loading RDB produced by version 7.0.15
+23018:M 09 Dec 2026 02:32:22.531 * RDB age 2 seconds
+23018:M 09 Dec 2026 02:32:22.531 * RDB memory usage when created 72.09 Mb
+23018:M 09 Dec 2026 02:32:23.523 * Done loading RDB, keys loaded: 400001, keys expired: 0.
+23018:M 09 Dec 2026 02:32:23.523 * DB loaded from disk: 0.993 seconds
+23018:M 09 Dec 2026 02:32:23.524 * Ready to accept connections

@@ -1,0 +1,13 @@
+## Ubuntu default: Automatic-Reboot is false
+(not set)
+Initial whitelist (not strict): 
+No packages found that can be upgraded unattended and no pending auto-removals
+no shutdown scheduled
+
+## with /etc/apt/apt.conf.d/52lab-reboot
+Unattended-Upgrade::Automatic-Reboot "true";
+Unattended-Upgrade::Automatic-Reboot-Time "02:30";
+Found /var/run/reboot-required, rebooting
+Shutdown msg: b"Reboot scheduled for Thu 2026-12-10 02:30:00 UTC, use 'shutdown -c' to cancel."
+scheduled for: 2026-12-10 02:30:00 UTC
+cancelled

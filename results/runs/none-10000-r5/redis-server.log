@@ -1,0 +1,13 @@
+21205:signal-handler (1796783457) Received SIGTERM scheduling shutdown...
+21205:M 09 Dec 2026 02:30:57.387 # User requested shutdown...
+21205:M 09 Dec 2026 02:30:57.391 * Removing the pid file.
+21205:M 09 Dec 2026 02:30:57.391 # Redis is now ready to exit, bye bye...
+21739:C 09 Dec 2026 02:30:57.557 * Supervised by systemd. Please make sure you set appropriate values for TimeoutStartSec and TimeoutStopSec in your service unit.
+21739:C 09 Dec 2026 02:30:57.557 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+21739:C 09 Dec 2026 02:30:57.557 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=21739, just started
+21739:C 09 Dec 2026 02:30:57.557 # Configuration loaded
+21739:M 09 Dec 2026 02:30:57.559 * monotonic clock: POSIX clock_gettime
+21739:M 09 Dec 2026 02:30:57.560 * Running mode=standalone, port=6379.
+21739:M 09 Dec 2026 02:30:57.560 # Server initialized
+21739:M 09 Dec 2026 02:30:57.560 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+21739:M 09 Dec 2026 02:30:57.561 * Ready to accept connections

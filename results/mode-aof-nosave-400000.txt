@@ -1,0 +1,7 @@
+
+yes
+400001
+4096 appendonlydir
+45600113 appendonly.aof.2.base.rdb
+0 appendonly.aof.2.incr.aof
+88 appendonly.aof.manifest

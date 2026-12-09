@@ -1,0 +1,7 @@
+2026-12-09 03:19:17,356 INFO Starting unattended upgrades script
+2026-12-09 03:19:17,357 INFO Allowed origins are: o=Ubuntu,a=noble, o=Ubuntu,a=noble-security, o=UbuntuESMApps,a=noble-apps-security, o=UbuntuESM,a=noble-infra-security
+2026-12-09 03:19:17,358 INFO Initial blacklist: redis-server
+2026-12-09 03:19:17,358 INFO Initial whitelist (not strict): 
+2026-12-09 03:19:23,146 INFO No packages found that can be upgraded unattended and no pending auto-removals
+2026-12-09 03:19:23,542 INFO Package redis-server is blacklisted.
+2026-12-09 03:19:23,545 INFO Package redis-tools is kept back because a related package is kept back or due to local apt_preferences(5).

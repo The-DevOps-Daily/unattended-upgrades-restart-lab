@@ -1,0 +1,1 @@
+lrwxrwxrwx 1 redis redis 0 Dec  9 03:17 /proc/2929/exe -> /usr/bin/redis-check-rdb

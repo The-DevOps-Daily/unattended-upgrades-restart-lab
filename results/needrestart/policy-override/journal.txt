@@ -1,0 +1,4 @@
+2026-12-09T03:18:14+00:00 uu-restart-lab systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+2026-12-09T03:18:25+00:00 uu-restart-lab systemd[1]: Started session-25.scope - Session 25 of User root.
+2026-12-09T03:18:37+00:00 uu-restart-lab systemd[1]: Started session-26.scope - Session 26 of User root.
+2026-12-09T03:18:48+00:00 uu-restart-lab systemd[1]: Started session-27.scope - Session 27 of User root.

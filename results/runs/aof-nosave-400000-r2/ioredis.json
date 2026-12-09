@@ -1,0 +1,39 @@
+{
+ "commands": 2951,
+ "failed": 0,
+ "failures": [],
+ "max_ms": 1238,
+ "p99_ms": 813,
+ "slow_commands": 95,
+ "events": [
+  {
+   "t": 1796784871.922,
+   "ev": "connect"
+  },
+  {
+   "t": 1796784871.928,
+   "ev": "ready"
+  },
+  {
+   "t": 1796784888.434,
+   "ev": "error",
+   "msg": "read ECONNRESET"
+  },
+  {
+   "t": 1796784888.442,
+   "ev": "close"
+  },
+  {
+   "t": 1796784888.442,
+   "ev": "reconnecting"
+  },
+  {
+   "t": 1796784888.514,
+   "ev": "connect"
+  },
+  {
+   "t": 1796784889.545,
+   "ev": "ready"
+  }
+ ]
+}

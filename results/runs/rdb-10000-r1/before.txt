@@ -1,0 +1,6 @@
+before_version=5:7.0.15-1build2
+before_pid=2954
+before_dbsize=10001
+used_memory_human:2.72M
+file 1140110 dump.rdb
+mem_available_kb=308564

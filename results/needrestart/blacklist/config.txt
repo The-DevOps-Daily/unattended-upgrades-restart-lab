@@ -1,0 +1,4 @@
+== /etc/apt/apt.conf.d/51lab-blacklist
+Unattended-Upgrade::Package-Blacklist {
+    "redis-server";
+};

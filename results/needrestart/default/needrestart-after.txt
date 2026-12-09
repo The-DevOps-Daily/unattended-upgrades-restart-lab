@@ -1,0 +1,6 @@
+NEEDRESTART-VER: 3.6
+NEEDRESTART-KCUR: 6.8.0-155-generic
+NEEDRESTART-KEXP: 6.8.0-155-generic
+NEEDRESTART-KSTA: 1
+NEEDRESTART-SVC: systemd-logind.service
+NEEDRESTART-SESS: root @ user manager service

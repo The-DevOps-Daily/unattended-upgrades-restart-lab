@@ -1,0 +1,23 @@
+48648:signal-handler (1796784992) Received SIGTERM scheduling shutdown...
+48648:M 09 Dec 2026 02:56:32.364 # User requested shutdown...
+48648:M 09 Dec 2026 02:56:32.368 * Calling fsync() on the AOF file.
+48648:M 09 Dec 2026 02:56:32.374 * Removing the pid file.
+48648:M 09 Dec 2026 02:56:32.374 # Redis is now ready to exit, bye bye...
+49174:C 09 Dec 2026 02:56:32.542 * Supervised by systemd. Please make sure you set appropriate values for TimeoutStartSec and TimeoutStopSec in your service unit.
+49174:C 09 Dec 2026 02:56:32.542 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+49174:C 09 Dec 2026 02:56:32.542 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=49174, just started
+49174:C 09 Dec 2026 02:56:32.542 # Configuration loaded
+49174:M 09 Dec 2026 02:56:32.542 * monotonic clock: POSIX clock_gettime
+49174:M 09 Dec 2026 02:56:32.544 * Running mode=standalone, port=6379.
+49174:M 09 Dec 2026 02:56:32.544 # Server initialized
+49174:M 09 Dec 2026 02:56:32.544 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+49174:M 09 Dec 2026 02:56:32.546 * Reading RDB base file on AOF loading...
+49174:M 09 Dec 2026 02:56:32.546 * Loading RDB produced by version 7.0.15
+49174:M 09 Dec 2026 02:56:32.546 * RDB age 193 seconds
+49174:M 09 Dec 2026 02:56:32.546 * RDB memory usage when created 72.06 Mb
+49174:M 09 Dec 2026 02:56:32.546 * RDB is base AOF
+49174:M 09 Dec 2026 02:56:33.312 * Done loading RDB, keys loaded: 400001, keys expired: 0.
+49174:M 09 Dec 2026 02:56:33.313 * DB loaded from base file appendonly.aof.2.base.rdb: 0.768 seconds
+49174:M 09 Dec 2026 02:56:33.314 * DB loaded from append only file: 0.769 seconds
+49174:M 09 Dec 2026 02:56:33.314 * Opening AOF incr file appendonly.aof.2.incr.aof on server start
+49174:M 09 Dec 2026 02:56:33.314 * Ready to accept connections

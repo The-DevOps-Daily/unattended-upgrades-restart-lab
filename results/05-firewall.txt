@@ -1,0 +1,19 @@
+# DigitalOcean firewall (attached by droplet ID)
+uu-restart-lab      protocol:tcp,ports:22,address:<ip>/32,action:allow                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        627890724
+# host firewall
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    <ip>              
+
+LISTEN 0      128          0.0.0.0:8099      0.0.0.0:*          
+LISTEN 0      128          0.0.0.0:6379      0.0.0.0:*          
+# from outside (this machine)
+port 8099: no answer within 8 s (closed)
+port 6379: no answer within 8 s (closed)
+port 22: open (expected)
+result: PASS

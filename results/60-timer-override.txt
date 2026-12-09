@@ -1,0 +1,29 @@
+Removed "/etc/systemd/system/timers.target.wants/apt-daily-upgrade.timer".
+## stock
+NEXT                            LEFT LAST                        PASSED UNIT                    ACTIVATES
+Wed 2026-12-09 06:51:51 UTC 3h 30min Wed 2026-12-09 01:59:35 UTC      - apt-daily-upgrade.timer apt-daily-upgrade.service
+
+## WRONG: drop-in without an empty OnCalendar= line
+[Timer]
+OnCalendar=*-*-* 00:30
+RandomizedDelaySec=15m
+$ systemctl show apt-daily-upgrade.timer -p TimersCalendar -p RandomizedDelayUSec
+TimersCalendar={ OnCalendar=*-*-* 00:30:00 ; next_elapse=Thu 2026-12-10 00:30:00 UTC }
+TimersCalendar={ OnCalendar=*-*-* 06:00:00 ; next_elapse=Wed 2026-12-09 06:00:00 UTC }
+RandomizedDelayUSec=15min
+
+## RIGHT: reset OnCalendar first
+[Timer]
+OnCalendar=
+OnCalendar=*-*-* 00:30
+RandomizedDelaySec=15m
+$ systemctl show apt-daily-upgrade.timer -p TimersCalendar -p RandomizedDelayUSec
+TimersCalendar={ OnCalendar=*-*-* 00:30:00 ; next_elapse=Thu 2026-12-10 00:30:00 UTC }
+RandomizedDelayUSec=15min
+$ systemctl list-timers apt-daily-upgrade.timer
+NEXT                        LEFT LAST                        PASSED UNIT                    ACTIVATES
+Thu 2026-12-10 00:43:36 UTC  21h Wed 2026-12-09 01:59:35 UTC      - apt-daily-upgrade.timer apt-daily-upgrade.service
+
+## 300 restarts with the override, fire times HH:MM UTC
+first: 00:30
+last:  00:44

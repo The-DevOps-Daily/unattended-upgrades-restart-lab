@@ -1,0 +1,3 @@
+== /etc/systemd/system/apt-daily-upgrade.service.d/lab.conf
+[Service]
+Environment=NEEDRESTART_MODE=l

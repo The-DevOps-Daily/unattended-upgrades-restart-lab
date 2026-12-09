@@ -1,0 +1,2 @@
+== /etc/needrestart/conf.d/50-lab.conf
+$nrconf{restart} = 'l';

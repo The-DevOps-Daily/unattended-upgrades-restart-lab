@@ -1,0 +1,8 @@
+3600 1 300 100 60 10000
+yes
+400001
+4096 appendonlydir
+45600113 dump.rdb
+45600113 appendonly.aof.2.base.rdb
+33120060 appendonly.aof.2.incr.aof
+88 appendonly.aof.manifest
